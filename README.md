@@ -7,6 +7,7 @@ Textos, imagens e painéis das análises que publico no LinkedIn, sobre gestão 
 | Tema | Painel | Texto | Código e dados |
 |---|---|---|---|
 | A seca avisou 21 meses antes: a chuva no Espírito Santo de 2007 a 2026 | [abrir](https://renanricardosilva.github.io/linkedin/chuva-es/) | [post.md](chuva-es/post.md) | [chuva-es](https://github.com/renanricardosilva/chuva-es) |
+| O temporal tem mês e hora marcados: a chuva intensa no Espírito Santo | [abrir](https://renanricardosilva.github.io/linkedin/chuva-intensa/) | [post.md](chuva-intensa/post.md) | [chuva-es](https://github.com/renanricardosilva/chuva-es) |
 
 ## Organização
 
