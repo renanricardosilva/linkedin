@@ -9,6 +9,10 @@ Textos, imagens e painéis das análises que publico no LinkedIn, sobre gestão 
 | A seca avisou 21 meses antes: a chuva no Espírito Santo de 2007 a 2026 | [abrir](https://renanricardosilva.github.io/linkedin/chuva-es/) | [post.md](chuva-es/post.md) | [chuva-es](https://github.com/renanricardosilva/chuva-es) |
 | O temporal tem mês e hora marcados: a chuva intensa no Espírito Santo | [abrir](https://renanricardosilva.github.io/linkedin/chuva-intensa/) | [post.md](chuva-intensa/post.md) | [chuva-es](https://github.com/renanricardosilva/chuva-es) |
 
+## Boletim em avaliação
+
+[Boletim GGQA 02/2026](https://renanricardosilva.github.io/linkedin/boletim-ggqa-02-2026/): chuva e El Niño no Espírito Santo, reunindo a primavera de 2026 e as duas análises acima. É uma versão para avaliação da Seama e do CICC El Niño, e ainda não é uma publicação oficial. A pasta tem o `index.html` e a `imagem.png`, usada na prévia do link.
+
 ## Organização
 
 Cada publicação tem a sua pasta:
